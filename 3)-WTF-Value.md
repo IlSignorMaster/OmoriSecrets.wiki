@@ -1,1 +1,3 @@
-.
+Il WTF Value è una caratteristica unica del gioco che aggiunge un elemento di imprevedibilità.
+La prima volta che un giocatore esce dalla [neighbors room](https://static.wikia.nocookie.net/omori/images/f/f4/Neighbor%27s_Room_%28Full_Map%29.png/revision/latest?cb=20220228041107&format=original), viene generato un numero casuale da 1 a 13, in base al quale si verificano alcuni piccoli cambiamenti nel gioco, come interazioni ed eventi.
+Questo aggiunge maggiore profondità al gioco, rendendolo più stimolante e divertente per i giocatori. Il WTF Value è parte integrante del gioco e aggiunge varietà e interesse a ogni partita.
