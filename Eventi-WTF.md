@@ -1,8 +1,8 @@
 1. La quantità di CLAMS data da TIFFANY DARLING quando si parla con lei nell'ultima risorsa dipende dal WTF value del giocatore. Questi variano da:
-* Se WTF è impostato da 1 a 3 = 2,000 CLAMS
-* Se WTF è impostato da 4 a 6 = 1,000 CLAMS
-* Se WTF è impostato da 7 a 9 = 500 CLAMS
-* Se WTF è impostato da 10 a 13 = 100 CLAMS.
+> * Se WTF è impostato da 1 a 3 = 2,000 CLAMS
+> * Se WTF è impostato da 4 a 6 = 1,000 CLAMS
+> * Se WTF è impostato da 7 a 9 = 500 CLAMS
+> * Se WTF è impostato da 10 a 13 = 100 CLAMS.
 
 2. Se WTF ≥ 2, una foto di qualcuno familiare apparirà nella mappa JUNKYARD TUNNELS 2. Interagire con OMORI come leader fa si che si trasformi in SOMETHING, facendo un rumore inquietante e poi scomparendo. Altri personaggi Taggati riceveranno solo lo stesso testo della foto nella NEIGHBOR'S ROOM.
 
@@ -28,7 +28,7 @@
 
 13. Se WTF ≥ 9, DADDY LONGLEGS appare nella PYREFLY FOREST nella stessa mappa con il RARE BEAR. DADDY LONGLEGS scomparirà lentamente quando l'evento viene caricato nel gioco, senza parlare alcuna linea di dialogo.
 
-* Notare che questo accade solo se il giocatore non ha ancora visitato OTHERWORLD. A causa della PYREFLY FOREST accessibile solo dopo che il giocatore completa OTHERWORLD, l'evento in sé è tecnicamente "inutilizzato".
+> * Notare che questo accade solo se il giocatore non ha ancora visitato OTHERWORLD. A causa della PYREFLY FOREST accessibile solo dopo che il giocatore completa OTHERWORLD, l'evento in sé è tecnicamente "inutilizzato".
 
 14. Se WTF ≥ 9, un SQUIZZARD appare nell'angolo in basso a destra della mappa SEACOW FARM. Gira intorno e non fa nulla.
 
